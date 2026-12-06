@@ -5,7 +5,8 @@
     ./hypr/hypr-config.nix
     ./nvim.nix
     ./gtk.nix
-    ./mime-apps.nix
+    ./xdg/mime-apps.nix
+    ./xdg/variables.nix
   ];
 
   home.packages = with pkgs; [
